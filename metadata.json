@@ -1,0 +1,6 @@
+{
+  "name": "ProteinFold Intelligence",
+  "description": "AI-powered protein structure, AlphaFold confidence, and ligand-binding pocket analysis platform with live UniProt, AlphaFold DB, and RCSB PDB integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
